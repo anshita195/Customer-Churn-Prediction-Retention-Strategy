@@ -33,7 +33,7 @@ Models trained with both **imbalanced** and **SMOTE-balanced** datasets:
 ### Final Model Selected
 - **Model:** LightGBM  
 - **Dataset:** Balanced  
-- **F1 Score (Churned Class):** 0.90
+- **F2 Score:** 0.71
 
 ---
 
@@ -50,7 +50,7 @@ Models trained with both **imbalanced** and **SMOTE-balanced** datasets:
   - Model performance metrics  
   - Hyperparameters  
   - Feature importance via LIME
-- Metrics: Precision, Recall, F1 for each class
+- Metrics: Precision, Recall, F2
 
 ---
 
